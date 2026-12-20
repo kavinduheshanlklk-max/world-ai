@@ -176,7 +176,7 @@ const sentCount = messages.filter((m) => m.role === "user").length;
  <button
     type="button"
     onClick={() =>
-      alert("WORLD AI Pro ($9/month) - Unlimited chats coming soon!")
+     window.open("YOUR_COPIED_POLAR_LINK", "_blank", "noopener,noreferrer") 
     }
     className="rounded-full bg-cyan-400 px-3 py-1 text-xs font-semibold text-black hover:bg-cyan-300"
   >
